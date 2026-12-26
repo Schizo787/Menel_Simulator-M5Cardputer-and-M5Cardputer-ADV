@@ -71,8 +71,6 @@
 - **PL:** To oprogramowanie jest udostępniane wyłącznie w celach edukacyjnych, parodystycznych i rozrywkowych („tak jak jest”) na licencji MIT. Wszystkie nazwy marek i produktów występujące w grze zostały użyte wyłącznie w kontekście satyrycznym oraz fikcyjnym i należą do ich prawowitych właścicieli. Autor nie prowadzi własnych serwerów, nie zbiera, nie przechowuje ani nie przetwarza żadnych danych użytkowników i nie moderuje ruchu na publicznych brokerach MQTT. Autor nie ponosi żadnej odpowiedzialności za treści tworzone przez użytkowników (w tym nicki, nazwy serwerów czy wiadomości na czacie) ani za jakiekolwiek interakcje między graczami. Gra zawiera humorystyczne odniesienia do alkoholu oraz łagodną, fikcyjną przemoc o klockowym, kreskówkowym charakterze. Nie przedstawia krwi ani realistycznych obrażeń. Alkohol i walki są elementami parodii i mechanikami gry, a nie zachętą do odtwarzania ich w prawdziwym życiu. Multiplayer oferuje nicki i czat tworzone przez graczy, dlatego mogą pojawić się niemoderowane lub nieodpowiednie treści. Nie udostępniaj danych osobowych.
 
 ## Player Moderation / Moderacja graczy
-- **EN:** Players should use passwords for private rooms and report/block abusive users. The host can kick players and close the server.
+- **EN:** Players should use passwords for private rooms and the host can kick players and close the server.
 
 - **PL:** Gracze mogą korzystać z hasła w pokojach prywatnych oraz Gospodarz pokoju może wyrzucać graczy i zamknąć serwer.
-
-## Informacje o treści / Content Notice
