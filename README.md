@@ -73,6 +73,6 @@
 ## Player Moderation / Moderacja graczy
 - **EN:** Players should use passwords for private rooms and report/block abusive users. The host can kick players and close the server.
 
-- **PL:** Gracze mogą korzystać z hasła w pokojach prywatnych oraz zgłaszać lub blokować obraźliwie zachowujące się osoby. Gospodarz pokoju może wyrzucać graczy i zamknąć serwer.
+- **PL:** Gracze mogą korzystać z hasła w pokojach prywatnych oraz Gospodarz pokoju może wyrzucać graczy i zamknąć serwer.
 
 ## Informacje o treści / Content Notice
