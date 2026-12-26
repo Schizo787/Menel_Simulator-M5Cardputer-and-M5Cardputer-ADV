@@ -58,9 +58,9 @@
 
 ## Installation (M5Launcher) / Instalacja
 
-1. Download `Menel_Simulator.bin` from this repository or the **Releases** section.
+1. Download Menel_Simulator from the **Releases** section.
 2. Copy the `.bin` file onto the microSD card of your M5Cardputer / Cardputer-Adv.
-3. Turn on the device, open **M5Launcher**, go to `SD` -> select `Menel_Simulator.bin` -> choose `Install` or `Load`.
+3. Turn on the device, open **M5Launcher**, go to `SD` -> select your file -> choose `Install` or `Load`.
 
 ---
 
