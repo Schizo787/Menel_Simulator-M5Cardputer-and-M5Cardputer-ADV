@@ -1,76 +1,75 @@
 # Menel Simulator — M5Cardputer Edition
 
-**EN:** A rich 2.5D open-world city & life simulation game built for **M5Stack Cardputer / Cardputer-Adv** (ESP32-S3). The game uses Polish wording by default, with a built-in instant toggle to switch the entire interface to English at any time (`[U]`). Packed with a dynamic Day/Night cycle, deep economy, electric scooters, sandbox Build Mode, local flash saves, and Global Wi-Fi Multiplayer.
+**EN:** A rich 2.5D open-world city & life simulation game built for **M5Stack Cardputer / Cardputer-Adv** (ESP32-S3). The game uses Polish wording by default, with an instant toggle to switch the entire interface to English anytime (`[U]`). Packed with a dynamic Day/Night & Weather cycle, deep economy, cars, electric scooters, custom home furnishing, SD card saves, and Global Wi-Fi Multiplayer.
 
-**PL:** Rozbudowany symulator życia i miasta w 2.5D z otwartym światem, stworzony na **M5Stack Cardputer / Cardputer-Adv** (ESP32-S3). Gra domyślnie posiada polskie napisy i słownictwo, ale w każdej chwili można jednym kliknięciem przełączyć cały interfejs na język angielski (`[U]`). Oferuje dynamiczny cykl dnia i nocy, rozbudowaną ekonomię, hulajnogi elektryczne, tryb budowania, lokalny zapis gry oraz globalny tryb Multiplayer przez Wi-Fi.
-
----
+**PL:** Rozbudowany symulator życia i miasta w 2.5D z otwartym światem, stworzony na **M5Stack Cardputer / Cardputer-Adv** (ESP32-S3). Gra domyślnie posiada polskie napisy i słownictwo, ale w każdej chwili można jednym kliknięciem przełączyć cały interfejs na język angielski (`[U]`). Oferuje dynamiczny cykl dnia, nocy i pogody, rozbudowaną ekonomię, samochody, hulajnogi elektryczne, własny dom do umeblowania, zapis na kartę SD oraz globalny tryb Multiplayer przez Wi-Fi.
 
 ## Key Features / Główne funkcje
 
-### 1. Open City & Survival Mechanics / Otwarte miasto i mechaniki przetrwania
-- **5 Survival Stats / 5 pasków statystyk:** Manage Health (`HP`), Hunger (`GL`), Energy (`EN`), Hygiene (`HG`), and Sobriety (`TR`).
-- **Dynamic Day & Night Cycle / Cykl Dnia i Nocy:** Seamless transitions between Morning, Day, Evening, and Night. At night, street lamps light up the city and electric scooters turn on their front headlights.
-- **City Patrols & NPCs / Patrole i przechodnie:** Interact with pedestrians for spare change, search dumpsters for cans and bottles, wash up in fountains, or rest on benches to recover energy.
+### 1. Open City, Weather & Survival / Otwarte miasto, pogoda i przetrwanie
+* **5 Survival Stats / 5 pasków statystyk:** Manage Health (`HP`), Hunger (`GL`), Energy (`EN`), Hygiene (`HG`), and Sobriety (`TR`). Eating food restores both Hunger and HP, while walking on foot slowly drains Energy and Hunger.
+* **Dynamic Day/Night & Weather / Cykl Dnia, Nocy i Pogody:** Smooth transitions between Morning, Day, Evening, and Night (with street lamps and vehicle headlights), plus dynamic Sun, Rain, and Snow weather effects.
+* **City Patrols & Street Fights / Patrole i walki:** Interact with pedestrians (`[E]`), search dumpsters, wash in fountains, rest on benches, or defend yourself in street fights (`[X]`).
 
 ### 2. Economy, Jobs & Investments / Ekonomia, praca i inwestycje
-- **12 Interactive Buildings / 12 interaktywnych budynków:** Visit Żabka 24H, Scrapyard (Skup Złomu), Kebab Ali, Pharmacy 24H (Apteka), Pawnshop (Lombard), Construction Site (Budowa), Clothing Store (Ubrania), Dog Shelter (Schronisko), Scooter Shop (Salon KuKirin), City Hall (Urząd), Casino 777, and the ZULCOIN Exchange.
-- **Passive Businesses / Pasywne biznesy:** Buy and upgrade 6 different businesses (`[B]`) that generate steady hourly income.
-- **Crypto & Casino / Giełda i Kasyno:** Trade ZULCOIN at live fluctuating prices or test your luck in Slots, Roulette (Red / Green 0), and Blackjack 21.
+* **14 Interactive Buildings / 14 interaktywnych budynków:** Visit Żabka 24H, Scrapyard (Skup Złomu), Kebab Ali, Pharmacy 24H (Apteka), Pawnshop (Lombard), Construction Site (Budowa), Clothing Store (Ubrania), Dog Shelter (Schronisko), Scooter Shop (Salon KuKirin), Car Dealer (Komis Aut), City Hall (Urząd), Casino 777, ZULCOIN Exchange, and Your Home (`TWOJ DOM`).
+* **Passive Businesses / Pasywne biznesy:** Buy and upgrade 6 businesses (`[B]`) generating hourly passive income.
+* **Crypto & Casino / Giełda i Kasyno:** Trade ZULCOIN at live prices or play Slots, Roulette (Red / Green 0), and Blackjack 21.
 
-### 3. Vehicles, Pets & Sandbox Mode / Pojazdy, psy i tryb budowania
-- **Electric Scooters / Hulajnogi elektryczne:** Buy and ride 4 models (KuKirin G2 Pro, G2 Master, G4, G4 Max) with distinct top speeds and night headlights (`[V]`).
-- **Companion Dogs / Psy towarzyszące:** Adopt dogs that help you scavenge cans and protect you from city patrols.
-- **Build Mode & Custom Worlds / Tryb budowania i światy:** Unlock Build Mode (`[G]`) to place 25 different tiles, decorations, NPCs, and fully functional buildings anywhere on the map, or generate an empty sandbox world (`[H]`).
+### 3. Vehicles, Custom Home & Sandbox / Pojazdy, własny dom i tryb budowania
+* **Cars & Electric Scooters / Auta i hulajnogi:** Buy and drive 4 cars (`[F]`: Fiat Seicento, VW Passat B5 TDI, BMW E46 330i, Audi RS6 VIP) and 4 electric scooters (`[V]`: KuKirin G2 Pro, G2 Master, G4, G4 Max) with night headlights.
+* **Buy & Furnish Your Home / Kup i umebluj własny dom:** Purchase your house at City Hall for `300,000 zl`, step inside (`[E]`), and press `[J]` to buy and place 16 functional and decorative furniture items anywhere inside (beds, Golden VIP Bed, WC, shower, fridge, stove, TV, PC, safe, and more).
+* **Sandbox Build Mode / Tryb budowania:** Unlock outdoor Build Mode (`[G]`) to place 26 tiles, NPCs, and buildings anywhere on the map, or manage custom worlds (`[H]`).
 
 ### 4. Global Wi-Fi Multiplayer / Globalny Multiplayer przez Wi-Fi
-- **Play Worldwide / Graj z ludźmi z całego świata:** Connect via 2.4 GHz Wi-Fi using your in-game Smartphone (`[T]`).
-- **Host or Join / Twórz lub dołączaj do pokoi:** Create open servers or password-protected private rooms, or browse the live global server list.
-- **Live Chat & Moderation / Czat na żywo i panel hosta:** Talk with other players in real time (`[Y]`). Server hosts can wipe the map, rename the room, change/remove passwords, kick specific players from a live player list, or close the server.
+* **Built-in Wi-Fi Scanner & Global Rooms / Skaner Wi-Fi i pokoje:** Scan and connect to 2.4 GHz Wi-Fi via your Smartphone (`[T]`), create open or password-protected servers, or join global rooms.
+* **Live Chat & Host Panel / Czat na żywo i panel hosta:** View chat history and talk in real time (`[Y]`, close with `ESC`). Hosts can wipe the map, rename the room, change/remove passwords, kick players, or close the server.
 
-### 5. Bilingual UI & Flash Save / Dwujęzyczność i zapis gry
-- **Instant Language Switch / Szybka zmiana języka:** Default Polish wording with full English translation available anytime in Settings (`[U]`).
-- **Persistent Save / Zapis w pamięci:** Save (`[Z]`) and load (`[L]`) your Singleplayer progress, inventory, money, and custom buildings directly to the device's internal flash memory.
+### 5. Bilingual UI & microSD Save / Dwujęzyczność i zapis na kartę SD
+* **Instant Language Switch / Zmiana języka:** Switch between Polish and English anytime in Settings (`[U]`).
+* **microSD Card Save (`MenelSaves.txt`) / Zapis na karcie microSD:** Save and load your Singleplayer progress, money, inventory, home interior, outdoor buildings, and Wi-Fi configuration in Settings (`[U]`) with a confirmation prompt (`[T/Y]` / `[N]`).
 
----
+## Promo Codes / Tajne kody
+Press `[C]` in-game to redeem promo codes:
+* **`XMAS10K`** — `+10,000 zl` starting bonus (one-time use per save).
 
 ## Controls / Sterowanie
-
-| Key / Klawisz | Action (EN) | Akcja (PL) |
-| :--- | :--- | :--- |
-| `W` `A` `S` `D` / Arrows | Move / Navigate menus | Poruszanie się / Nawigacja w menu |
-| `E` / `ENTER` | Interact / Enter building / Confirm | Interakcja / Wejście do budynku / Zatwierdź |
-| `DEL` / `BtnA (G0)` | Close menu / Cancel | Zamknij okno / Anuluj |
-| `I` | Open Inventory (Bag) | Otwórz plecak (Ekwipunek) |
-| `B` | Passive Businesses menu | Menu pasywnych biznesów |
-| `V` | Mount / Dismount Scooter | Wsiądź / Zejdź z hulajnogi |
-| `T` | Open Smartphone (MP & Delivery) | Otwórz Smartfon (Multiplayer i dostawy) |
-| `Y` | Multiplayer Live Chat | Czat na żywo w Multiplayerze |
-| `M` | Toggle City Minimap | Otwórz / Zamknij minimapę miasta |
-| `G` | Toggle Build Mode | Włącz / Wyłącz tryb budowania |
-| `H` | World Manager (Save/Load/Empty) | Zarządzanie światami |
-| `C` | Enter Promo Code | Wpisz tajny kod |
-| `Z` / `L` | Quick Save / Load (Singleplayer) | Szybki zapis / wczytanie (Singleplayer) |
-| `U` | Settings (Language PL/EN, Sound) | Ustawienia (Język PL/EN, Dźwięk) |
-| `R` | Reset Game | Reset gry |
-
----
+* **`W A S D` / Arrows:** Move / Navigate menus / Move build cursor (Poruszanie się / Nawigacja)
+* **`E` / `ENTER`:** Interact / Enter or exit buildings / Confirm (Interakcja / Wejście i wyjście z budynków / Zatwierdź)
+* **`X`:** Punch / Street fight (Cios / Walka wręcz)
+* **`DEL` / `BtnA (G0)`:** Close menu / Cancel (Zamknij okno / Anuluj)
+* **`I`:** Open Inventory / Bag (Otwórz plecak)
+* **`B`:** Passive Businesses menu (Menu pasywnych biznesów)
+* **`V`:** Mount / Dismount Electric Scooter (Wsiądź / Zejdź z hulajnogi)
+* **`F`:** Enter / Exit Car (Wsiądź / Wysiądź z samochodu)
+* **`J`:** Furnish Home — works **only inside** your house (`[Q]`/`[E]` select, `[SPACE]` buy & place) (Meblowanie domu — działa **tylko w środku** domu)
+* **`G`:** Outdoor Build Mode — works **only outside** (`[Q]`/`[E]` select, `[SPACE]` place) (Tryb budowania — działa **tylko na podwórku**)
+* **`T`:** Open Smartphone — MP, Wi-Fi scanner, delivery, save (Otwórz Smartfon)
+* **`Y`:** Open Multiplayer Live Chat (`ESC` / `Fn + ~` to close) (Otwórz czat MP, zamknięcie `ESC`)
+* **`M`:** Toggle City Minimap (Minimapa miasta)
+* **`H`:** World Manager (Zarządzanie światami)
+* **`C`:** Enter Promo Code (Wpisz kod promocyjny)
+* **`U`:** Settings — Language PL/EN, Sound, Save/Load `MenelSaves.txt` & Reset Game with confirmation (Ustawienia — Język, Dźwięk, Zapis/Wczytanie i Reset z potwierdzeniem)
 
 ## Installation (M5Launcher) / Instalacja
-
-1. Download Menel_Simulator from the **Releases** section.
+1. Download the latest `Menel_Simulator` `.bin` file from the **Releases** section.
 2. Copy the `.bin` file onto the microSD card of your M5Cardputer / Cardputer-Adv.
-3. Turn on the device, open **M5Launcher**, go to `SD` -> select your file -> choose `Install` or `Load`.
+3. Turn on the device, open **M5Launcher**, go to `SD` -> select the `.bin` file -> choose `Install` or `Load`.
 
----
+## Security Warning & Legal Notice / Ostrzeżenie bezpieczeństwa i wyłączenie odpowiedzialności
+* **SECURITY WARNING (`MenelSaves.txt`) / OSTRZEŻENIE BEZPIECZEŃSTWA:**
 
-## Disclaimer & Legal Notice / Wyłączenie odpowiedzialności
+  * **EN:** **NEVER share, send, or show your `MenelSaves.txt` file to anyone!** This save file is stored locally on your microSD card and contains your saved Wi-Fi network name (SSID) and Wi-Fi password in plain text so you do not have to re-type them. Keep your save file strictly private.
 
-- **EN:** This software is provided strictly for educational, parody, and entertainment purposes ("AS IS") under the MIT License. All brand names, product names, and references appearing in the game are used purely in a satirical and fictional context and belong to their respective owners. The author does not operate any private servers, does not collect, store, or process any user data, and does not moderate traffic on public MQTT brokers. The author assumes zero responsibility or liability for any user-generated content (including nicknames, server names, or chat messages) or any interactions between users. This game contains humorous references to alcohol and mild, fictional cartoon violence. There is no graphic blood or realistic injury. Alcohol and fights are parody/game mechanics, not encouragement to reproduce these behaviors in real life. Multiplayer includes player-generated nicknames and live chat; users may encounter unmoderated or inappropriate content. Do not share personal information.
+  * **PL:** **NIGDY nikomu nie podawaj, nie wysyłaj ani nie pokazuj swojego pliku zapisu `MenelSaves.txt`!** Plik ten zapisuje się lokalnie na Twojej karcie microSD i przechowuje nazwę Twojej sieci Wi-Fi (SSID) oraz hasło do Wi-Fi w formie tekstowej, abyś nie musiał wpisywać ich ponownie. Zachowaj ten plik wyłącznie dla siebie!
+* **Disclaimer / Wyłączenie odpowiedzialności:**
 
-- **PL:** To oprogramowanie jest udostępniane wyłącznie w celach edukacyjnych, parodystycznych i rozrywkowych („tak jak jest”) na licencji MIT. Wszystkie nazwy marek i produktów występujące w grze zostały użyte wyłącznie w kontekście satyrycznym oraz fikcyjnym i należą do ich prawowitych właścicieli. Autor nie prowadzi własnych serwerów, nie zbiera, nie przechowuje ani nie przetwarza żadnych danych użytkowników i nie moderuje ruchu na publicznych brokerach MQTT. Autor nie ponosi żadnej odpowiedzialności za treści tworzone przez użytkowników (w tym nicki, nazwy serwerów czy wiadomości na czacie) ani za jakiekolwiek interakcje między graczami. Gra zawiera humorystyczne odniesienia do alkoholu oraz łagodną, fikcyjną przemoc o klockowym, kreskówkowym charakterze. Nie przedstawia krwi ani realistycznych obrażeń. Alkohol i walki są elementami parodii i mechanikami gry, a nie zachętą do odtwarzania ich w prawdziwym życiu. Multiplayer oferuje nicki i czat tworzone przez graczy, dlatego mogą pojawić się niemoderowane lub nieodpowiednie treści. Nie udostępniaj danych osobowych.
+  * **EN:** This software is provided strictly for educational, parody, and entertainment purposes ("AS IS") under the MIT License. All brand names, product names, and references appearing in the game are used purely in a satirical and fictional context and belong to their respective owners. The author does not operate any private servers, does not collect, store, or process any user data, and does not moderate traffic on public MQTT brokers. The author assumes zero responsibility or liability for any user-generated content (including nicknames, server names, or chat messages) or any interactions between users. This game contains humorous references to alcohol and mild, fictional cartoon violence with no graphic blood or realistic injury. Multiplayer includes player-generated nicknames and live chat; users may encounter unmoderated content. Do not share personal information.
 
-## Player Moderation / Moderacja graczy
-- **EN:** Players should use passwords for private rooms and the host can kick players and close the server.
+  * **PL:** To oprogramowanie jest udostępniane wyłącznie w celach edukacyjnych, parodystycznych i rozrywkowych („tak jak jest”) na licencji MIT. Wszystkie nazwy marek i produktów występujące w grze zostały użyte wyłącznie w kontekście satyrycznym oraz fikcyjnym i należą do ich prawowitych właścicieli. Autor nie prowadzi własnych serwerów, nie zbiera, nie przechowuje ani nie przetwarza żadnych danych użytkowników i nie moderuje ruchu na publicznych brokerach MQTT. Autor nie ponosi żadnej odpowiedzialności za treści tworzone przez użytkowników (w tym nicki, nazwy serwerów czy wiadomości na czacie) ani za jakiekolwiek interakcje między graczami. Gra zawiera humorystyczne odniesienia do alkoholu oraz łagodną, fikcyjną przemoc o klockowym charakterze bez krwi. Multiplayer oferuje nicki i czat tworzone przez graczy, dlatego mogą pojawić się niemoderowane treści. Nie udostępniaj danych osobowych.
 
-- **PL:** Gracze mogą korzystać z hasła w pokojach prywatnych oraz Gospodarz pokoju może wyrzucać graczy i zamknąć serwer.
+* **Player Moderation / Moderacja graczy:**
+
+  * **EN:** Players can protect private rooms with passwords, and room hosts can kick players or close the server at any time.
+
+  * **PL:** Gracze mogą chronić prywatne pokoje hasłem, a gospodarz pokoju może w każdej chwili wyrzucić gracza lub zamknąć serwer.
